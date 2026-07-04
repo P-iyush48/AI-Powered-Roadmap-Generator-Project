@@ -1,0 +1,57 @@
+.roadmap-main{
+    padding: 40px;
+}
+.roadmap-main>h1{
+    color: whitesmoke;
+    margin-bottom: 20px;
+    font-size: 42px;
+}
+
+.roadmap-container{
+    width: 100%;
+    border: 1px solid white;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.roadmap-card{
+    width: 800px;
+    max-width: fit-content;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1.5px solid red;
+    padding: 20px;
+}
+.roadmap-card>p{
+    color: whitesmoke;
+}
+
+.seperator-line{
+    height: 50px;
+    width: 3.5px;
+    background: whitesmoke;
+    position: relative;
+    margin: 15px 0px;
+}
+.seperator-line>div{
+    position: absolute;
+    bottom: -5px;
+    width: 5px;
+    height: 35px;
+    
+}
+.arrow-left{
+    left: -12px;
+    rotate: -45deg;
+    background: rgb(194, 34, 34);
+}
+.arrow-right{
+    background: blue;
+    right: -12px;
+    rotate: 45deg;
+}

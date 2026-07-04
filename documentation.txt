@@ -1,0 +1,12 @@
+Project Name: AI Project Roadmap Generator
+-------------------------------------------
+
+What are the reasion and Why I was development this project:
+As a Students and any User(person) want to make web site, applications or any other project. Person searching on browser they have seen every website and AI will not provide proper roadmap. When User communicate with AI of a couple of minutes then it will get some kind of information regarding the project work or a roadmap. 
+User tell seperatly that programming language i know and i have better grips in this P.L., Then AI, response him about this programming language like this kind of questions and you may give these questions answer and lot of waist your time and you don't have receive a proper roadmap.
+
+Roadmap:
+Roadmap is a direction or a steps that tells you what is your next step (means roadmap guide you as a friend or a teacher 'do these thing after this and this ...' / 'learn this topic before kind of topic' like this ) based on your topic, each an every topics have different roadmap but mostly topics are have same roadmap/steps, different some steps that based on your topic, programming language and what are the fetures you think to implement on project.
+
+W
+
