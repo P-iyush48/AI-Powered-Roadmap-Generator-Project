@@ -5,7 +5,7 @@ async function callAI(prompt) {
       method: "POST",
       headers: {
         Authorization:
-          "Bearer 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",
+          process.env.Ai_Api_Key,
           "Content-Type": "application/json"
       },
       body: JSON.stringify({
