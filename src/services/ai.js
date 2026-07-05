@@ -19,7 +19,6 @@ async function callAI(prompt) {
       }),
     },
   );
-  //API key:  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
 
   const data = await response.json();
 
